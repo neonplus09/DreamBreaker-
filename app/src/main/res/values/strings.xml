@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Dream Breaker</string>
+    <string name="notif_channel_reminder_name">Odak Hatırlatıcıları</string>
+    <string name="notif_channel_reminder_desc">Dikkatini şimdiki ana nazikçe yönlendiren zamanlanmış hatırlatmalar.</string>
+    <string name="notif_action_focus">Odaklan</string>
+    <string name="notif_action_log">Kaydet</string>
+    <string name="nav_today">Bugün</string>
+    <string name="nav_focus">Odak</string>
+    <string name="nav_sleep">Uyku</string>
+    <string name="nav_track">Takip</string>
+    <string name="nav_settings">Ayarlar</string>
+</resources>

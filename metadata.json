@@ -1,0 +1,6 @@
+{
+  "name": "Dream Breaker",
+  "description": "Aşırı hayal kurmayı azaltmaya, şimdiki ana odaklanmaya ve uyku öncesinde rahatlamaya yardımcı çevrimdışı kişisel odaklanma uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
